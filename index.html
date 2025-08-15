@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dolce Époque Desserts</title>
+  <meta name="description" content="Postres artesanales por docena en Miami. Cupcakes, cake pops, chocoflan, flan, tres leches, fresas con crema, mini gelatinas, arroz con leche y cheesecake." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+            serif: ['Playfair Display', 'ui-serif', 'Georgia']
+          },
+          colors: {
+            gold: '#C9A54F'
+          },
+          boxShadow: {
+            gold: '0 0 0 1px rgba(201,165,79,0.35), 0 6px 18px rgba(0,0,0,0.06)'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .gold-text{background:linear-gradient(135deg,#d5ba72 0%,#faeed1 35%,#c9a54f 60%,#a47a2c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .foil{background:linear-gradient(135deg,#d5ba72 0%,#faeed1 35%,#c9a54f 60%,#a47a2c 100%);}
+    .marble{background-image:url('https://images.unsplash.com/photo-1582582621957-cf63c4b8232d?q=80&w=1600&auto=format&fit=crop');background-size:cover;background-position:center}
+    .marble-light{background-image:url('https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?q=80&w=1600&auto=format&fit=crop');background-size:cover;background-position:center}
+    .badge{display:inline-block;padding:.35rem .7rem;border-radius:9999px;border:1px solid rgba(201,165,79,.55);background:#fff8e1;color:#7a5a17;font-weight:600;font-size:.8rem}
+  </style>
+</head>
+<body class="bg-white text-zinc-900 selection:bg-yellow-100/60">
+  <!-- Top bar -->
+  <header class="sticky top-0 z-40 bg-white/85 backdrop-blur border-b border-zinc-200">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-full p-[2px] foil shadow-gold">
+          <div class="w-full h-full rounded-full bg-white grid place-items-center">
+            <span class="font-serif text-lg gold-text">DE</span>
+          </div>
+        </div>
+        <div>
+          <p class="text-xl font-serif leading-none gold-text">Dolce Époque</p>
+          <p class="text-[11px] tracking-wide text-zinc-500">Desserts · Miami, FL</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-6 text-sm text-zinc-700">
+        <a class="hover:text-zinc-900" href="#menu">Menú</a>
+        <a class="hover:text-zinc-900" href="#contacto">Contacto</a>
+      </nav>
+      <a href="https://wa.me/17867997935?text=Hola%2C%20quiero%20cotizar%20una%20docena%20en%20Dolce%20%C3%89poque." target="_blank" class="rounded-full px-5 py-3 text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 shadow-lg">WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative marble-light">
+    <div class="absolute inset-0 bg-white/76"></div>
+    <div class="relative max-w-6xl mx-auto px-4 py-24 text-center">
+      <h1 class="text-5xl font-serif gold-text">Elegancia que se convierte en sabor</h1>
+      <p class="mt-4 text-zinc-700 max-w-2xl mx-auto">Postres artesanales por <b>docena</b>. Precios editables en <code>productos.json</code>. Entregas en Miami.</p>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="text-center max-w-2xl mx-auto">
+      <p class="uppercase tracking-[0.22em] text-[12px] text-zinc-600">Nuestro Menú</p>
+      <h2 class="mt-2 text-4xl font-serif gold-text">Clásicos por docena</h2>
+      <p class="mt-3 text-zinc-600">Actualiza los precios en <code>productos.json</code> y se verán aquí al instante.</p>
+    </div>
+
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-7" id="cards"></div>
+  </section>
+
+  <!-- CTA strip -->
+  <section class="marble relative">
+    <div class="absolute inset-0 bg-black/60"></div>
+    <div class="relative max-w-6xl mx-auto px-4 py-10 text-center">
+      <p class="text-white/80">Pedidos por docena · Personalizamos sabores y decoraciones</p>
+      <a href="https://wa.me/17867997935?text=Hola%2C%20quiero%20hacer%20un%20pedido%20por%20docena%20en%20Dolce%20%C3%89poque." target="_blank" class="inline-block mt-4 rounded-full px-6 py-3 text-sm font-semibold text-black bg-white hover:bg-white/90">Cotizar por WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contacto" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="text-center max-w-2xl mx-auto">
+      <p class="uppercase tracking-[0.22em] text-[12px] text-zinc-600">Contacto</p>
+      <h2 class="mt-2 text-3xl font-serif gold-text">Estamos para atenderte</h2>
+      <p class="mt-3 text-zinc-700">15272 SW 11th St, Miami, FL · +1 (786) 799-7935</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p class="text-sm text-white/80">© <span id="year"></span> Dolce Époque Desserts.</p>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="https://instagram.com/dolce.epoque" target="_blank" class="hover:underline">Instagram</a>
+        <a href="https://facebook.com/dolce.epoque" target="_blank" class="hover:underline">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const CATALOG = [
+      ["cupcakes","https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1200&auto=format&fit=crop","Bizcocho esponjoso con buttercream suave."],
+      ["cake_pops","https://images.unsplash.com/photo-1551024709-8f23befc6cf7?q=80&w=1200&auto=format&fit=crop","Bocados bañados en chocolate, perfectos para eventos."],
+      ["chocoflan","https://images.unsplash.com/photo-1600275669283-9a46b1d3c1aa?q=80&w=1200&auto=format&fit=crop","Pastel de chocolate con capa de flan y caramelo."],
+      ["flan","https://images.unsplash.com/photo-1604908176997-4313b8494f8e?q=80&w=1200&auto=format&fit=crop","Seda en cucharada, caramelo ámbar y vainilla natural."],
+      ["tres_leches","https://images.unsplash.com/photo-1551029506-080eb3f2d843?q=80&w=1200&auto=format&fit=crop","Bizcocho suave empapado en leches, coronado con crema."],
+      ["fresas_crema","https://images.unsplash.com/photo-1461009209120-103fed0cd8dd?q=80&w=1200&auto=format&fit=crop","Fresas frescas con crema dulce y toque de vainilla."],
+      ["mini_gelatinas","https://images.unsplash.com/photo-1606923829579-0cb981a83e2b?q=80&w=1200&auto=format&fit=crop","Porciones individuales, colores y sabores personalizables."],
+      ["arroz_leche","https://images.unsplash.com/photo-1600334129128-685c5582fd5a?q=80&w=1200&auto=format&fit=crop","Cremoso, con canela y ralladura de limón."],
+      ["cheesecake","https://images.unsplash.com/photo-1541782694403-c6d60e8ee0dc?q=80&w=1200&auto=format&fit=crop","Base de galleta y crema de queso horneada."]
+    ];
+
+    async function loadPrices(){
+      try{
+        const res = await fetch('productos.json', {cache:'no-cache'});
+        const data = await res.json();
+        const items = data.items || {};
+        const unit = data.unit || "Docena";
+        const currency = data.currency || "USD";
+        const $cards = document.getElementById('cards');
+        $cards.innerHTML = '';
+        CATALOG.forEach(([key,img,desc])=>{
+          const item = items[key] || {name:key, price:null};
+          const price = item.price;
+          const priceLabel = (price===null || price===undefined) ? 'Consultar' : new Intl.NumberFormat('es-US',{style:'currency',currency}).format(price);
+          const name = item.name || key;
+          const el = document.createElement('article');
+          el.className = "group rounded-2xl overflow-hidden bg-white/95 border border-zinc-200 hover:shadow-gold hover:-translate-y-0.5 transition";
+          el.innerHTML = `
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="${img}" alt="${name}" class="h-full w-full object-cover group-hover:scale-105 transition">
+            </div>
+            <div class="p-5">
+              <div class="flex items-start justify-between gap-4">
+                <h3 class="text-lg font-semibold">${name}</h3>
+                <span class="badge">${priceLabel}</span>
+              </div>
+              <p class="mt-1 text-[12px] text-zinc-500">${unit}</p>
+              <p class="mt-2 text-sm text-zinc-600">${desc}</p>
+              <div class="mt-4 flex items-center justify-between">
+                <a href="https://wa.me/17867997935?text=${encodeURIComponent('Hola, me interesa una docena de ' + name)}" target="_blank" class="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 transition shadow">Cotizar</a>
+                <span class="text-xs text-zinc-500">por docena</span>
+              </div>
+            </div>`;
+          $cards.appendChild(el);
+        });
+      }catch(e){
+        document.getElementById('cards').innerHTML = '<p class="text-sm text-zinc-600">No se pudo cargar <code>productos.json</code>. La web funciona igual; súbelo más tarde.</p>';
+      }
+    }
+    loadPrices();
+  </script>
+</body>
+</html>

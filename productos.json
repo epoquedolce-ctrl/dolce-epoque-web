@@ -1,0 +1,42 @@
+{
+  "currency": "USD",
+  "unit": "Docena",
+  "items": {
+    "cupcakes": {
+      "name": "Cupcakes",
+      "price": null
+    },
+    "cake_pops": {
+      "name": "Cake Pops",
+      "price": null
+    },
+    "chocoflan": {
+      "name": "Chocoflan",
+      "price": null
+    },
+    "flan": {
+      "name": "Flan",
+      "price": null
+    },
+    "tres_leches": {
+      "name": "Tres Leches",
+      "price": null
+    },
+    "fresas_crema": {
+      "name": "Fresas con Crema",
+      "price": null
+    },
+    "mini_gelatinas": {
+      "name": "Mini Gelatinas",
+      "price": null
+    },
+    "arroz_leche": {
+      "name": "Arroz con Leche",
+      "price": null
+    },
+    "cheesecake": {
+      "name": "Cheesecake",
+      "price": null
+    }
+  }
+}
